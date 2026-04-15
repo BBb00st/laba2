@@ -1,0 +1,46 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.portfolio-grid {
+    display: grid;
+    /* Створюємо 3 рівні колонки */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; /* Відстань між картками */
+    margin-top: 50px;
+}
+
+.portfolio-item {
+    background: #fff;
+    border: 1px solid #eee;
+    /* Пам'ятай про гострі кути, як ти просив раніше */
+    border-radius: 0; 
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.portfolio-item:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.item-content {
+    padding: 20px;
+}
+
+/* Колір кнопок з макету (фіолетовий акцент) */
+.btn-case {
+    color: #A020F0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-more {
+    background-color: #A020F0;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    margin-top: 40px;
+}

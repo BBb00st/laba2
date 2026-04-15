@@ -1,0 +1,48 @@
+/* Загальні налаштування */
+body {
+    background-color: #F4F4F4; /* Колір фону, який ми бачили у Figma */
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.portfolio-title {
+    font-size: 42px;
+    margin-bottom: 40px;
+    color: #1A1A1A;
+}
+
+/* Сітка */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    gap: 30px;
+}
+
+/* Картка */
+.portfolio-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 0; /* Твій фірмовий стиль з гострими кутами */
+    text-align: left;
+}
+
+.item-image img {
+    width: 100%;
+    display: block;
+}
+
+.item-content {
+    padding: 20px;
+}
+
+.btn-case {
+    color: #7E42FF; /* Той самий фіолетовий Primary з макету */
+    text-decoration: none;
+    font-weight: bold;
+}
